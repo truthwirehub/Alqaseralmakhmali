@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alqaser Almakhmali Delivery Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBlue: '#0c2340',
+                        brandYellow: '#f2a900',
+                        brandNavy: '#001e42'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-brandBlue text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center">
+                    <div class="text-xl font-bold tracking-wider flex flex-col">
+                        <span class="text-brandYellow text-2xl font-black">ALQASER ALMAKHMALI</span>
+                        <span class="text-xs tracking-widest text-gray-300">DELIVERY SERVICES</span>
+                        <span class="text-xs text-right text-brandYellow font-arabic" dir="rtl">القصر المخملي لخدمات توصيل الطلبات</span>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6 font-medium">
+                        <a href="#home" class="hover:text-brandYellow px-3 py-2 transition">Home</a>
+                        <a href="#about" class="hover:text-brandYellow px-3 py-2 transition">About Us</a>
+                        <a href="#services" class="hover:text-brandYellow px-3 py-2 transition">Services</a>
+                        <a href="#coverage" class="hover:text-brandYellow px-3 py-2 transition">Coverage Areas</a>
+                        <a href="#contact" class="bg-brandYellow text-brandBlue font-bold px-4 py-2 rounded-md hover:bg-white hover:text-brandBlue transition">Contact Us</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-brandNavy px-4 pt-2 pb-4 space-y-2">
+            <a href="#home" class="block text-white hover:text-brandYellow py-2">Home</a>
+            <a href="#about" class="block text-white hover:text-brandYellow py-2">About Us</a>
+            <a href="#services" class="block text-white hover:text-brandYellow py-2">Services</a>
+            <a href="#coverage" class="block text-white hover:text-brandYellow py-2">Coverage Areas</a>
+            <a href="#contact" class="block bg-brandYellow text-brandBlue text-center font-bold py-2 rounded">Contact Us</a>
+        </div>
+    </nav>
+
+    <section id="home" class="relative bg-brandBlue text-white py-24 px-4 overflow-hidden min-h-[80vh] flex items-center">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#f2a900_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div class="max-w-7xl mx-auto w-full relative z-10 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="bg-brandYellow text-brandBlue font-bold px-3 py-1 rounded-full text-sm uppercase tracking-wider">Reliable Logistics</span>
+                <h1 class="text-4xl md:text-6xl font-black mt-4 leading-tight">
+                    Fast, Reliable & <br><span class="text-brandYellow">Professional</span> Delivery Services
+                </h1>
+                <p class="mt-6 text-lg text-gray-300 max-w-xl">
+                    ALQASER ALMAKHMALI DELIVERY SERVICES provides secure, efficient, and on-time delivery solutions for businesses and individuals throughout the United Arab Emirates.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-4">
+                    <a href="https://wa.me/971564405031" target="_blank" class="bg-brandYellow text-brandBlue font-bold px-8 py-4 rounded-lg shadow-lg hover:bg-white hover:scale-105 transition transform flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> Book a Delivery
+                    </a>
+                    <a href="#services" class="border-2 border-white text-white font-semibold px-8 py-4 rounded-lg hover:bg-white hover:text-brandBlue transition">
+                        Our Services
+                    </a>
+                </div>
+            </div>
+            <div class="bg-brandNavy/50 backdrop-blur-md p-8 rounded-2xl border border-gray-700/50 shadow-2xl relative">
+                <div class="absolute -top-6 -right-6 w-24 h-24 bg-brandYellow/10 rounded-full blur-xl"></div>
+                <h3 class="text-2xl font-bold mb-6 text-brandYellow flex items-center gap-2">
+                    <i class="fa-solid fa-circle-check"></i> Why Choose Us?
+                </h3>
+                <ul class="space-y-4 text-gray-200">
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-bolt text-brandYellow"></i> Fast & Reliable Service</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-user-shield text-brandYellow"></i> Professional Delivery Team</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-tags text-brandYellow"></i> Competitive Pricing</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-comments text-brandYellow"></i> Real-Time Communication</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-box-open text-brandYellow"></i> Secure Package Handling</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-handshake text-brandYellow"></i> Customer-Focused & Flexible</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-black text-brandBlue uppercase tracking-wide">About Our Company</h2>
+                <div class="h-1 w-20 bg-brandYellow mx-auto mt-4 rounded"></div>
+                <p class="mt-6 text-gray-600 text-lg leading-relaxed">
+                    <strong>ALQASER ALMAKHMALI DELIVERY SERVICES</strong> is a Dubai-based logistics and delivery company dedicated to providing dependable, fast, and cost-effective transportation solutions. We serve businesses, e-commerce stores, and individuals with a strict commitment to punctuality, professionalism, and customer satisfaction.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-16">
+                <div class="bg-gray-50 p-8 rounded-xl border-l-4 border-brandYellow shadow-sm">
+                    <div class="w-12 h-12 bg-brandBlue text-brandYellow rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brandBlue mb-2">Our Mission</h3>
+                    <p class="text-gray-600">To deliver every package safely, efficiently, and on time while exceeding customer expectations at every single step.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl border-l-4 border-brandBlue shadow-sm">
+                    <div class="w-12 h-12 bg-brandYellow text-brandBlue rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brandBlue mb-2">Our Vision</h3>
+                    <p class="text-gray-600">To become one of the most trusted, secure, and preferred delivery service providers across the entire UAE.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-brandBlue uppercase tracking-wide">Our Premium Services</h2>
+                <div class="h-1 w-20 bg-brandYellow mx-auto mt-4 rounded"></div>
+                <p class="mt-4 text-gray-600">Tailored delivery solutions designed to meet all your corporate and personal logistics requirements.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brandYellow text-4xl mb-4"><i class="fa-solid fa-truck-fast"></i></div>
+                        <h3 class="text-xl font-bold text-brandBlue mb-2">Same-Day Delivery</h3>
+                        <p class="text-gray-600 text-sm">Urgent and time-sensitive deliveries completed securely within just a few hours.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brandYellow text-4xl mb-4"><i class="fa-solid fa-box"></i></div>
+                        <h3 class="text-xl font-bold text-brandBlue mb-2">Parcel Delivery</h3>
+                        <p class="text-gray-600 text-sm">Safe, smooth, and standard transportation of your packages across destinations.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brandYellow text-4xl mb-4"><i class="fa-solid fa-file-shield"></i></div>
+                        <h3 class="text-xl font-bold text-brandBlue mb-2">Document Delivery</h3>
+                        <p class="text-gray-600 text-sm">Highly secure and completely confidential handling of important legal or corporate documents.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brandYellow text-4xl mb-4"><i class="fa-solid fa-cart-shopping"></i></div>
+                        <h3 class="text-xl font-bold text-brandBlue mb-2">E-Commerce Delivery</h3>
+                        <p class="text-gray-600 text-sm">Optimized last-mile logistics solutions for online stores to guarantee happy customers.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brandYellow text-4xl mb-4"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3 class="text-xl font-bold text-brandBlue mb-2">Corporate Logistics</h3>
+                        <p class="text-gray-600 text-sm">Customized, reliable bulk or scheduled business delivery setups for large enterprises.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brandYellow text-4xl mb-4"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <h3 class="text-xl font-bold text-brandBlue mb-2">UAE-Wide Delivery</h3>
+                        <p class="text-gray-600 text-sm">Comprehensive network coverage for seamless deliveries across all 7 Emirates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="coverage" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-brandBlue uppercase tracking-wide">Our Coverage Areas</h2>
+                <div class="h-1 w-20 bg-brandYellow mx-auto mt-4 rounded"></div>
+                <p class="mt-4 text-gray-600">We operate extensively inside Dubai and link your shipments effectively across all the UAE Emirates.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <h3 class="text-2xl font-bold text-brandBlue mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-location-crosshairs text-brandYellow"></i> Dubai Core Areas
+                    </h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-medium hover:bg-brandYellow/10 transition">📍 Business Bay</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-medium hover:bg-brandYellow/10 transition">📍 Downtown Dubai</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-medium hover:bg-brandYellow/10 transition">📍 Dubai Marina</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-medium hover:bg-brandYellow/10 transition">📍 Jumeirah</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-medium hover:bg-brandYellow/10 transition">📍 Deira</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-medium hover:bg-brandYellow/10 transition">📍 Bur Dubai</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-medium hover:bg-brandYellow/10 transition">📍 Al Barsha</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-medium hover:bg-brandYellow/10 transition">📍 Jebel Ali</span>
+                    </div>
+                </div>
+
+                <div class="bg-brandBlue text-white p-8 rounded-2xl shadow-lg relative overflow-hidden">
+                    <div class="absolute -bottom-10 -right-10 text-white/5 text-9xl font-bold"><i class="fa-solid fa-globe"></i></div>
+                    <h3 class="text-2xl font-bold text-brandYellow mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-map text-white"></i> Emirates-Wide Network
+                    </h3>
+                    <div class="grid grid-cols-2 gap-4 text-brandBlue">
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-bold">🇦🇪 Abu Dhabi</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-bold">🇦🇪 Sharjah</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-bold">🇦🇪 Ajman</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-bold">🇦🇪 Fujairah</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-bold">🇦🇪 Ras Al Khaimah</span>
+                        <span class="bg-white p-3 rounded shadow-sm text-sm font-bold">🇦🇪 Umm Al Quwain</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-black text-brandYellow uppercase tracking-wide">Contact Us</h2>
+                    <p class="mt-4 text-gray-400">Get in touch with us today for booking inquiries, customized pricing quotes, or general delivery support questions.</p>
+                    
+                    <div class="mt-8 space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="text-brandYellow text-2xl mt-1"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-300">Phone Number</h4>
+                                <p class="text-lg text-white hover:text-brandYellow transition"><a href="tel:+971564405031">+971 56 440 5031</a></p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="text-green-500 text-2xl mt-1"><i class="fa-brands fa-whatsapp"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-300">WhatsApp Support</h4>
+                                <p class="text-lg text-white hover:text-green-400 transition"><a href="https://wa.me/971564405031" target="_blank">+971 56 440 5031</a></p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="text-brandYellow text-2xl mt-1"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-300">Email Address</h4>
+                                <p class="text-lg text-white hover:text-brandYellow transition"><a href="mailto:alqaserdelivery@gmail.com">alqaserdelivery@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="text-brandYellow text-2xl mt-1"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-300">Office Address</h4>
+                                <p class="text-gray-300">Office #2, Al Rigga Road, Deira, Dubai, UAE</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 shadow-xl text-center">
+                    <h3 class="text-2xl font-bold text-white mb-4">Need a Quick Delivery Setup?</h3>
+                    <p class="text-gray-400 mb-8">Chat directly with our support desk on WhatsApp for instant onboarding or price estimations.</p>
+                    <a href="https://wa.me/971564405031" target="_blank" class="block w-full bg-green-600 text-white font-bold text-center py-4 rounded-xl shadow-lg hover:bg-green-700 hover:scale-[1.02] transition transform text-lg">
+                        <i class="fa-brands fa-whatsapp mr-2"></i> Start WhatsApp Chat
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brandBlue text-gray-400 py-8 border-t border-brandNavy text-center text-sm">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>&copy; 2026 <strong>Alqaser Almakhmali Delivery Services</strong>. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+        
+        // Close menu upon item selection
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
